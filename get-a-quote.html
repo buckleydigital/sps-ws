@@ -37,21 +37,20 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/site.css">
   <style>
-header { background: white; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 20px rgba(0,0,0,0.08); border-bottom: 1px solid var(--border); }
 .survey-section { padding: 80px 24px 100px; position: relative; overflow: hidden; }
 .survey-section::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 360px; background: var(--charcoal); z-index: 0; }
 .survey-section::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 360px; background: radial-gradient(ellipse 80% 80% at 50% 100%, rgba(246,158,61,0.2) 0%, transparent 70%); z-index: 0; }
 .survey-wrap { max-width: 660px; margin: 0 auto; position: relative; z-index: 1; }
 .survey-header { text-align: center; margin-bottom: 48px; }
-.section-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--orange-light); margin-bottom: 12px; }
-.section-title { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 900; font-size: clamp(38px, 5vw, 58px); text-transform: uppercase; line-height: 1; color: white; margin-bottom: 12px; }
+.section-label { color: var(--orange-light); }
+.section-title { font-size: clamp(38px, 5vw, 58px); color: white; margin-bottom: 12px; }
 .survey-header p { color: #888; font-size: 16px; }
 .survey-card { background: white; border-radius: 20px; box-shadow: 0 24px 80px rgba(0,0,0,0.15); overflow: hidden; }
 .progress-bar { height: 5px; background: #f0ede8; }
 .progress-fill { height: 100%; background: var(--orange); transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
 .survey-body { padding: 52px 48px; }
-.step-indicator { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange); margin-bottom: 12px; }
-.survey-q { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 34px; font-weight: 700; text-transform: uppercase; color: var(--charcoal); margin-bottom: 8px; line-height: 1.1; }
+.step-indicator { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange-ink); margin-bottom: 12px; }
+.survey-q { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 34px; font-weight: 700; color: var(--charcoal); margin-bottom: 8px; line-height: 1.1; }
 .survey-hint { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
 .options-grid { display: grid; gap: 14px; }
 .option-card { border: 2px solid var(--border); border-radius: 12px; padding: 20px 24px; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; gap: 16px; background: white; text-align: left; width: 100%; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
@@ -62,69 +61,49 @@ header { background: white; padding: 14px 24px; display: flex; align-items: cent
 .option-title { font-weight: 600; font-size: 16px; color: var(--charcoal); margin-bottom: 2px; }
 .option-desc { font-size: 13px; color: var(--text-muted); }
 .option-check { width: 24px; height: 24px; border: 2px solid var(--border); border-radius: 50%; flex-shrink: 0; transition: all 0.2s; display: flex; align-items: center; justify-content: center; font-size: 12px; color: transparent; }
-.option-card.selected .option-check { background: var(--orange); border-color: var(--orange); color: white; }
-.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.option-card.selected .option-check { background: var(--orange); border-color: var(--orange); color: var(--on-orange); }
+.form-group { margin-bottom: 16px; }
 .form-group input { border: 2px solid var(--border); border-radius: 10px; padding: 14px 18px; font-size: 16px; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 400; transition: border-color 0.2s; outline: none; background: #fafaf8; color: var(--charcoal); }
 .form-group input:focus { border-color: var(--orange); background: white; }
 .form-group input::placeholder { color: #bbb; }
 .summary-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
-.pill { background: rgba(246,158,61,0.1); border: 1px solid rgba(246,158,61,0.3); color: var(--orange-dark); padding: 5px 14px; border-radius: 100px; font-size: 13px; font-weight: 600; }
+.pill { background: rgba(246,158,61,0.1); border: 1px solid rgba(246,158,61,0.3); color: var(--orange-ink); padding: 5px 14px; border-radius: 100px; font-size: 13px; font-weight: 600; }
 .survey-nav { display: flex; gap: 12px; margin-top: 32px; }
 .btn-back { padding: 14px 24px; border: 2px solid var(--border); border-radius: 10px; background: white; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 600; color: var(--text-muted); transition: all 0.2s; }
 .btn-back:hover { border-color: #aaa; color: var(--charcoal); }
-.btn-next { flex: 1; padding: 16px 24px; background: var(--orange); color: white; border: none; border-radius: 10px; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.btn-next { flex: 1; padding: 16px 24px; background: var(--orange); color: var(--on-orange); border: none; border-radius: 10px; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 8px; }
 .btn-next:hover { background: var(--orange-dark); }
 .btn-next:disabled { opacity: 0.4; cursor: not-allowed; }
 .thankyou { display: none; text-align: center; padding: 64px 48px; }
 .thankyou-icon { width: 80px; height: 80px; background: rgba(246,158,61,0.1); border: 2px solid rgba(246,158,61,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 36px; margin: 0 auto 28px; animation: pop-in 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) both; }
-.thankyou h2 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 44px; font-weight: 900; text-transform: uppercase; color: var(--charcoal); margin-bottom: 12px; }
+.thankyou h2 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 44px; font-weight: 800; color: var(--charcoal); margin-bottom: 12px; }
 .thankyou p { color: var(--text-muted); font-size: 16px; line-height: 1.7; max-width: 380px; margin: 0 auto 28px; }
 .thankyou-number { display: inline-block; background: var(--charcoal); color: white; padding: 14px 32px; border-radius: 8px; font-size: 18px; font-weight: 700; text-decoration: none; }
 .survey-trust { display: flex; justify-content: center; gap: 32px; margin-top: 28px; flex-wrap: wrap; }
-.survey-trust-item { display: flex; align-items: center; gap: 6px; color: #888; font-size: 13px; }
+.survey-trust-item { display: flex; align-items: center; gap: 6px; color: #666; font-size: 13px; }
 .survey-step { animation: slide-in 0.35s cubic-bezier(0.4, 0, 0.2, 1) both; }
 @keyframes slide-in { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: translateX(0); } }
-.footer-brand img { height: 48px; margin-bottom: 16px; display: block; }
-.footer-brand p { color: #555; font-size: 14px; line-height: 1.7; max-width: 280px; margin-bottom: 20px; }
-.footer-col h4 { color: white; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 20px; }
-.footer-col a { display: block; color: #555; text-decoration: none; font-size: 14px; margin-bottom: 10px; transition: color 0.2s; }
-.footer-col a:hover { color: var(--orange); }
-.footer-bottom p { color: #444; font-size: 13px; }
-.footer-bottom a { color: var(--orange); text-decoration: none; }
 @media (max-width: 600px) {
   .survey-body { padding: 36px 24px; }
   .thankyou { padding: 48px 24px; }
   .survey-trust { gap: 16px; }
 }
-.why-icon .i { width: 20px; height: 20px; }
-.stars-row .i { width: 0.7em; height: 0.7em; }
-.footer-contact-item .i { color: var(--orange); width: 16px; height: 16px; }
-.survey-trust-item .i { color: var(--orange); width: 15px; height: 15px; }
-.option-check .i, .opt-chk .i { width: 14px; height: 14px; stroke-width: 3; }
-h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
-header { display: grid; grid-template-columns: 1fr auto 1fr; column-gap: 32px; padding-left: max(24px, calc((100% - 1200px) / 2)); padding-right: max(24px, calc((100% - 1200px) / 2)); }
-header > :first-child { justify-self: start; display: flex; align-items: center; }
-header nav { justify-self: center; }
-header .header-cta { justify-self: end; }
-@media (max-width: 900px) {
-  header { display: flex; justify-content: space-between; }
-  header nav, header .header-cta { display: none; }
-}
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- HEADER -->
 <header>
   <a href="/"><img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO.png" alt="Stanley's Painting Services"></a>
-  <nav>
+  <nav aria-label="Main">
     <a href="/">Home</a>
     <a href="/services.html">Services</a>
     <a href="/service-areas.html">Service Areas</a>
     <a href="/contact.html">Contact</a>
   </nav>
-  <a href="/get-a-quote.html" class="header-cta active" style="background:var(--orange-dark);">Get Free Quote →</a>
-  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+  <a href="/get-a-quote.html" class="header-cta active" aria-current="page">Get Free Quote →</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
     <span></span><span></span><span></span>
   </button>
   <div class="mobile-nav" id="mobile-nav">
@@ -136,12 +115,14 @@ header .header-cta { justify-self: end; }
   </div>
 </header>
 
+<main id="main">
+
 <!-- SURVEY -->
 <section class="survey-section">
   <div class="survey-wrap">
     <div class="survey-header">
       <div class="section-label">Free Quote · No Obligation</div>
-      <h2 class="section-title">Get a Free<br>Painting Quote</h2>
+      <h1 class="section-title">Get a free<br>painting quote</h1>
       <p>Tell us about your project and we'll provide you with a detailed quote.</p>
     </div>
 
@@ -154,10 +135,10 @@ header .header-cta { justify-self: end; }
         <!-- STEP 1: Project Type -->
         <div id="step1" class="survey-step">
           <div class="step-indicator">Step 1 of 5</div>
-          <h3 class="survey-q">What project are you<br>looking to complete?</h3>
+          <h2 class="survey-q">What project are you<br>looking to complete?</h2>
           <p class="survey-hint">Select the type of painting service you need.</p>
           <div class="options-grid">
-            <button class="option-card" onclick="selectOption('projectType', 'Interior Painting', this)">
+            <button class="option-card" aria-pressed="false" onclick="selectOption('projectType', 'Interior Painting', this)">
               <span class="option-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z"/><path d="M4 18v2"/><path d="M20 18v2"/></svg></span>
               <div class="option-text">
                 <div class="option-title">Interior Painting</div>
@@ -165,7 +146,7 @@ header .header-cta { justify-self: end; }
               </div>
               <div class="option-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
-            <button class="option-card" onclick="selectOption('projectType', 'Exterior Painting', this)">
+            <button class="option-card" aria-pressed="false" onclick="selectOption('projectType', 'Exterior Painting', this)">
               <span class="option-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
               <div class="option-text">
                 <div class="option-title">Exterior Painting</div>
@@ -173,7 +154,7 @@ header .header-cta { justify-self: end; }
               </div>
               <div class="option-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
-            <button class="option-card" onclick="selectOption('projectType', 'Roof Painting', this)">
+            <button class="option-card" aria-pressed="false" onclick="selectOption('projectType', 'Roof Painting', this)">
               <span class="option-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M7 7.5V4h3v1.2"/></svg></span>
               <div class="option-text">
                 <div class="option-title">Roof Painting</div>
@@ -181,7 +162,7 @@ header .header-cta { justify-self: end; }
               </div>
               <div class="option-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
-            <button class="option-card" onclick="selectOption('projectType', 'Other', this)">
+            <button class="option-card" aria-pressed="false" onclick="selectOption('projectType', 'Other', this)">
               <span class="option-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></span>
               <div class="option-text">
                 <div class="option-title">Other</div>
@@ -201,7 +182,7 @@ header .header-cta { justify-self: end; }
         <div id="step2" class="survey-step" style="display:none">
           <div class="step-indicator">Step 2 of 5</div>
           <div class="summary-pills" id="summaryPills2"></div>
-          <h3 class="survey-q">What's your<br>name?</h3>
+          <h2 class="survey-q">What's your<br>name?</h2>
           <p class="survey-hint">So we know who we're talking to.</p>
           <div class="form-group">
             <label>Your Full Name</label>
@@ -217,7 +198,7 @@ header .header-cta { justify-self: end; }
         <div id="step3" class="survey-step" style="display:none">
           <div class="step-indicator">Step 3 of 5</div>
           <div class="summary-pills" id="summaryPills3"></div>
-          <h3 class="survey-q">Your email<br>address?</h3>
+          <h2 class="survey-q">Your email<br>address?</h2>
           <p class="survey-hint">We'll send your quote directly to your inbox.</p>
           <div class="form-group">
             <label>Email Address</label>
@@ -233,7 +214,7 @@ header .header-cta { justify-self: end; }
         <div id="step4" class="survey-step" style="display:none">
           <div class="step-indicator">Step 4 of 5</div>
           <div class="summary-pills" id="summaryPills4"></div>
-          <h3 class="survey-q">Your phone<br>number?</h3>
+          <h2 class="survey-q">Your phone<br>number?</h2>
           <p class="survey-hint">So we can call to discuss your project and provide an accurate quote.</p>
           <div class="form-group">
             <label>Mobile Number</label>
@@ -251,7 +232,7 @@ header .header-cta { justify-self: end; }
         <div id="step5" class="survey-step" style="display:none">
           <div class="step-indicator">Step 5 of 5</div>
           <div class="summary-pills" id="summaryPills5"></div>
-          <h3 class="survey-q">Property<br>address?</h3>
+          <h2 class="survey-q">Property<br>address?</h2>
           <p class="survey-hint">This helps us give you the most accurate quote possible.</p>
           <div class="form-group">
             <label>Property Address</label>
@@ -266,7 +247,7 @@ header .header-cta { justify-self: end; }
         <!-- THANK YOU -->
         <div id="thankyou" class="thankyou">
           <div class="thankyou-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
-          <h2>Quote Request Sent!</h2>
+          <h2>Quote request sent!</h2>
           <p>Thanks! We've received your details and one of our friendly Gold Coast team members will be in touch very shortly with your personalised painting quote.</p>
           <p style="margin-bottom:24px;font-weight:600;color:var(--charcoal);">Can't wait? Give us a call now:</p>
           <a href="tel:0406665708" class="thankyou-number"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0406 665 708</a>
@@ -284,25 +265,27 @@ header .header-cta { justify-self: end; }
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO-WHITE.png" alt="Stanley's Painting Services">
+      <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO-WHITE.png" alt="Stanley's Painting Services" loading="lazy" decoding="async">
       <p>Professional painting services across the Gold Coast. Exterior, interior, roof and driveway painting by locals who take pride in every job.</p>
       <a href="tel:0406665708" class="footer-contact-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0406 665 708</a>
       <a href="mailto:contact@stanleyspainting.com.au" class="footer-contact-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> contact@stanleyspainting.com.au</a>
       <span class="footer-contact-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Gold Coast, QLD</span>
     </div>
     <div class="footer-col">
-      <h4>Services</h4>
+      <h2>Services</h2>
       <a href="/services.html">Exterior Painting</a>
       <a href="/services.html">Interior Painting</a>
       <a href="/services.html">Roof Painting</a>
       <a href="/services.html">Driveway Painting</a>
     </div>
     <div class="footer-col">
-      <h4>Company</h4>
+      <h2>Company</h2>
       <a href="/">Home</a>
       <a href="/services.html">Services</a>
       <a href="/service-areas.html">Service Areas</a>
@@ -324,6 +307,7 @@ header .header-cta { justify-self: end; }
     answers[field] = value;
     el.closest('.options-grid').querySelectorAll('.option-card').forEach(c => c.classList.remove('selected'));
     el.classList.add('selected');
+    el.closest('.options-grid').querySelectorAll('.option-card').forEach(c => c.setAttribute('aria-pressed', c === el));
     if (field === 'projectType') document.getElementById('nextBtn1').disabled = false;
   }
 
@@ -422,12 +406,16 @@ header .header-cta { justify-self: end; }
   const ham = document.getElementById('hamburger');
   const mobileNav = document.getElementById('mobile-nav');
   ham.addEventListener('click', () => {
-    ham.classList.toggle('open');
-    mobileNav.classList.toggle('open');
+    const open = mobileNav.classList.toggle('open');
+    ham.classList.toggle('open', open);
+    ham.setAttribute('aria-expanded', open);
+    ham.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   });
   mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
     ham.classList.remove('open');
     mobileNav.classList.remove('open');
+    ham.setAttribute('aria-expanded', 'false');
+    ham.setAttribute('aria-label', 'Open menu');
   }));
 </script>
 
