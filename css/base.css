@@ -1,0 +1,14 @@
+/* Stanley's Painting: shared tokens, reset, type and icons (all pages) */
+:root { --orange: #F69E3D; --orange-dark: #e08828; --orange-light: #fdb96a; --charcoal: #1c1c1e; --dark: #111; --light-bg: #fafaf8; --text-muted: #666; --border: #e8e4de; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 400; background: var(--light-bg); color: var(--charcoal); overflow-x: hidden; }
+header img { height: 48px; }
+.header-cta { background: var(--orange); color: white; padding: 10px 22px; border-radius: 6px; font-weight: 600; font-size: 14px; text-decoration: none; transition: background 0.2s; white-space: nowrap; }
+.header-cta:hover { background: var(--orange-dark); }
+.i { width: 1em; height: 1em; display: inline-block; vertical-align: -0.14em; flex-shrink: 0; }
+.trust-item .i { width: 18px; height: 18px; }
+.why-icon, .contact-icon, .area-icon, .property-icon, .option-emoji, .opt-emoji, .success-icon, .thankyou-icon, .ty-icon { color: var(--orange); line-height: 1; }
+.stars-row { display: inline-flex; gap: 0.12em; color: var(--orange); }
+.i-stat { width: 0.62em; height: 0.62em; vertical-align: 0.06em; margin-left: 2px; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; font-feature-settings: 'cv11', 'ss01'; }
