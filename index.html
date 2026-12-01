@@ -37,10 +37,16 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/site.css">
   <style>
-.hero-wrap { padding: 20px 24px 0; max-width: 1248px; margin: 0 auto; }
+.hero-wrap { padding: 16px 16px 0; }
 .hero { background: #fff url('sps-exterior.png') center top / 100% auto no-repeat; position: relative; overflow: hidden; padding: clamp(150px, 30vw, 360px) 24px 56px; text-align: center; border: 1px solid var(--border); border-radius: 28px; box-shadow: 0 20px 60px rgba(28,28,30,0.08); }
 .hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, #fff 0%, #fff calc(100% - clamp(180px, 46vw, 560px)), rgba(255,255,255,0.85) calc(100% - clamp(140px, 36vw, 440px)), rgba(255,255,255,0) calc(100% - clamp(40px, 10vw, 140px))); pointer-events: none; }
 .hero > * { position: relative; }
+@media (min-width: 901px) {
+  .hero-wrap { padding: 16px 20px 0; }
+  .hero { min-height: calc(100svh - 77px - 16px); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; background-size: cover; background-position: center 35%; padding: 120px 48px 48px; }
+  .hero::before { background: linear-gradient(to top, #fff 0%, #fff 34%, rgba(255,255,255,0.88) 50%, rgba(255,255,255,0.35) 66%, rgba(255,255,255,0) 80%); }
+  .hero-stats { margin-top: 40px; padding-top: 28px; width: 100%; max-width: 1100px; }
+}
 .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid rgba(246,158,61,0.45); color: var(--orange-ink); padding: 6px 16px; border-radius: 100px; font-size: 13px; font-weight: 600; letter-spacing: 0.2px; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(0,0,0,0.06); }
 .hero-badge .dot { width: 7px; height: 7px; background: var(--orange); border-radius: 50%; animation: pulse 2s infinite; }
 @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.8); } }
