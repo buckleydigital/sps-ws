@@ -24,7 +24,8 @@
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -39,7 +40,7 @@
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'DM Sans', sans-serif; font-weight: 300; background: var(--light-bg); color: var(--charcoal); overflow-x: hidden; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 400; background: var(--light-bg); color: var(--charcoal); overflow-x: hidden; }
 
     /* HEADER */
     header { background: var(--charcoal); padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 20px rgba(0,0,0,0.4); }
@@ -53,7 +54,7 @@
     .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(246,158,61,0.15); border: 1px solid rgba(246,158,61,0.4); color: var(--orange-light); padding: 6px 16px; border-radius: 100px; font-size: 13px; font-weight: 500; letter-spacing: 0.5px; margin-bottom: 28px; position: relative; }
     .hero-badge .dot { width: 7px; height: 7px; background: var(--orange); border-radius: 50%; animation: blink 2s infinite; }
     @keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(0.8)} }
-    .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: clamp(42px, 7vw, 80px); line-height: 0.95; color: white; text-transform: uppercase; letter-spacing: -1px; position: relative; margin-bottom: 24px; }
+    .hero h1 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 900; font-size: clamp(42px, 7vw, 80px); line-height: 0.95; color: white; text-transform: uppercase; letter-spacing: -1px; position: relative; margin-bottom: 24px; }
     .hero h1 span { color: var(--orange); display: block; }
     .hero-sub { font-size: clamp(16px, 2.5vw, 20px); color: #aaa; max-width: 560px; margin: 0 auto 40px; line-height: 1.6; position: relative; }
     .hero-sub strong { color: white; font-weight: 600; }
@@ -63,7 +64,7 @@
     .hero-small { margin-top: 16px; color: #777; font-size: 13px; position: relative; }
     .hero-stats { display: flex; justify-content: center; gap: 40px; margin-top: 60px; position: relative; flex-wrap: wrap; }
     .hero-stat { text-align: center; }
-    .hero-stat-num { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 44px; color: var(--orange); line-height: 1; }
+    .hero-stat-num { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 900; font-size: 44px; color: var(--orange); line-height: 1; }
     .hero-stat-label { color: #888; font-size: 13px; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
     .hero-divider { width: 1px; height: 50px; background: #333; align-self: center; }
 
@@ -81,11 +82,11 @@
     .progress-fill { height: 100%; background: var(--orange); width: 33%; transition: width 0.5s cubic-bezier(0.4,0,0.2,1); }
     .survey-body { padding: 48px 44px; }
     .step-ind { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange); margin-bottom: 12px; }
-    .survey-q { font-family: 'Barlow Condensed', sans-serif; font-size: 32px; font-weight: 700; text-transform: uppercase; color: var(--charcoal); margin-bottom: 8px; line-height: 1.1; }
+    .survey-q { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 32px; font-weight: 700; text-transform: uppercase; color: var(--charcoal); margin-bottom: 8px; line-height: 1.1; }
     .survey-hint { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
 
     .opts { display: grid; gap: 14px; }
-    .opt { border: 2px solid var(--border); border-radius: 12px; padding: 20px 24px; cursor: pointer; transition: border-color 0.2s, background 0.2s; display: flex; align-items: center; gap: 16px; background: white; text-align: left; width: 100%; font-family: 'DM Sans', sans-serif; }
+    .opt { border: 2px solid var(--border); border-radius: 12px; padding: 20px 24px; cursor: pointer; transition: border-color 0.2s, background 0.2s; display: flex; align-items: center; gap: 16px; background: white; text-align: left; width: 100%; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
     .opt:hover { border-color: var(--orange); background: rgba(246,158,61,0.04); }
     .opt.sel { border-color: var(--orange); background: rgba(246,158,61,0.08); }
     .opt-emoji { font-size: 28px; width: 40px; text-align: center; flex-shrink: 0; pointer-events: none; }
@@ -98,14 +99,14 @@
     .form-grid { display: grid; gap: 16px; }
     .fg { display: flex; flex-direction: column; gap: 6px; }
     .fg label { font-size: 13px; font-weight: 600; color: var(--charcoal); letter-spacing: 0.3px; }
-    .fg input { border: 2px solid var(--border); border-radius: 10px; padding: 14px 18px; font-size: 16px; font-family: 'DM Sans', sans-serif; font-weight: 300; outline: none; background: #fafaf8; color: var(--charcoal); transition: border-color 0.2s; }
+    .fg input { border: 2px solid var(--border); border-radius: 10px; padding: 14px 18px; font-size: 16px; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 400; outline: none; background: #fafaf8; color: var(--charcoal); transition: border-color 0.2s; }
     .fg input:focus { border-color: var(--orange); background: white; }
     .fg input::placeholder { color: #bbb; }
 
     .snav { display: flex; gap: 12px; margin-top: 32px; }
-    .btn-back { padding: 14px 24px; border: 2px solid var(--border); border-radius: 10px; background: white; cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: 15px; font-weight: 600; color: var(--text-muted); transition: all 0.2s; }
+    .btn-back { padding: 14px 24px; border: 2px solid var(--border); border-radius: 10px; background: white; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 600; color: var(--text-muted); transition: all 0.2s; }
     .btn-back:hover { border-color: #aaa; color: var(--charcoal); }
-    .btn-next { flex: 1; padding: 16px 24px; background: var(--orange); color: white; border: none; border-radius: 10px; cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: 16px; font-weight: 700; transition: background 0.2s; }
+    .btn-next { flex: 1; padding: 16px 24px; background: var(--orange); color: white; border: none; border-radius: 10px; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; transition: background 0.2s; }
     .btn-next:hover:not(:disabled) { background: var(--orange-dark); }
     .btn-next:disabled { opacity: 0.4; cursor: not-allowed; }
 
@@ -119,14 +120,14 @@
     .ty { text-align: center; padding: 60px 44px; }
     .ty-icon { width: 80px; height: 80px; background: rgba(246,158,61,0.1); border: 2px solid rgba(246,158,61,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 36px; margin: 0 auto 28px; animation: pop 0.5s cubic-bezier(0.175,0.885,0.32,1.275) both; }
     @keyframes pop { from{transform:scale(0);opacity:0} to{transform:scale(1);opacity:1} }
-    .ty h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 40px; font-weight: 900; text-transform: uppercase; color: var(--charcoal); margin-bottom: 12px; }
+    .ty h2 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 40px; font-weight: 900; text-transform: uppercase; color: var(--charcoal); margin-bottom: 12px; }
     .ty p { color: var(--text-muted); font-size: 16px; line-height: 1.7; max-width: 380px; margin: 0 auto 20px; }
     .ty-call { display: inline-block; background: var(--charcoal); color: white; padding: 14px 32px; border-radius: 8px; font-size: 18px; font-weight: 700; text-decoration: none; margin-top: 8px; }
 
     /* PROCESS */
     .process { padding: 90px 24px; max-width: 1100px; margin: 0 auto; }
     .section-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--orange); margin-bottom: 12px; }
-    .section-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: clamp(34px, 5vw, 56px); text-transform: uppercase; line-height: 1; letter-spacing: -0.5px; color: var(--charcoal); margin-bottom: 16px; }
+    .section-title { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 900; font-size: clamp(34px, 5vw, 56px); text-transform: uppercase; line-height: 1; letter-spacing: -0.5px; color: var(--charcoal); margin-bottom: 16px; }
     .section-sub { color: var(--text-muted); font-size: 17px; max-width: 500px; line-height: 1.6; margin-bottom: 60px; }
     .process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2px; }
     .step { background: white; padding: 40px 32px; border: 1px solid var(--border); transition: all 0.3s; }
@@ -135,8 +136,8 @@
     .step:hover { background: var(--charcoal); border-color: var(--charcoal); }
     .step:hover .step-num { color: var(--orange); }
     .step:hover .step-h, .step:hover .step-p { color: white; }
-    .step-num { font-family: 'Barlow Condensed', sans-serif; font-size: 72px; font-weight: 900; color: #f0ede8; line-height: 1; margin-bottom: 16px; transition: color 0.3s; }
-    .step-h { font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; text-transform: uppercase; margin-bottom: 10px; transition: color 0.3s; }
+    .step-num { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 72px; font-weight: 900; color: #f0ede8; line-height: 1; margin-bottom: 16px; transition: color 0.3s; }
+    .step-h { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 26px; font-weight: 700; text-transform: uppercase; margin-bottom: 10px; transition: color 0.3s; }
     .step-p { font-size: 15px; color: var(--text-muted); line-height: 1.6; transition: color 0.3s; }
 
     /* WHY */
@@ -153,7 +154,7 @@
 
     /* BOTTOM CTA */
     .bottom-cta { background: var(--orange); padding: 80px 24px; text-align: center; }
-    .bottom-cta h2 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(40px,6vw,70px); font-weight: 900; text-transform: uppercase; color: white; line-height: 1; margin-bottom: 16px; }
+    .bottom-cta h2 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: clamp(40px,6vw,70px); font-weight: 900; text-transform: uppercase; color: white; line-height: 1; margin-bottom: 16px; }
     .bottom-cta p { color: rgba(255,255,255,0.8); font-size: 17px; margin-bottom: 32px; }
     .btn-dark { display: inline-block; background: var(--charcoal); color: white; padding: 18px 44px; border-radius: 8px; font-size: 17px; font-weight: 700; text-decoration: none; transition: background 0.2s; }
     .btn-dark:hover { background: #000; }
@@ -178,6 +179,22 @@
       .header-cta { display: none; }
       .survey-q { font-size: 26px; }
     }
+
+    /* - LINE ICONS - */
+    .i { width: 1em; height: 1em; display: inline-block; vertical-align: -0.14em; flex-shrink: 0; }
+    .trust-item .i { width: 18px; height: 18px; }
+    .why-icon, .contact-icon, .area-icon, .property-icon, .option-emoji, .opt-emoji, .success-icon, .thankyou-icon, .ty-icon { color: var(--orange); line-height: 1; }
+    .why-icon .i { width: 20px; height: 20px; }
+    .stars-row { display: inline-flex; gap: 0.12em; color: var(--orange); }
+    .stars-row .i { width: 0.7em; height: 0.7em; }
+    .i-stat { width: 0.62em; height: 0.62em; vertical-align: 0.06em; margin-left: 2px; }
+    .footer-contact-item .i { color: var(--orange); width: 16px; height: 16px; }
+    .survey-trust-item .i { color: var(--orange); width: 15px; height: 15px; }
+    .option-check .i, .opt-chk .i { width: 14px; height: 14px; stroke-width: 3; }
+
+    /* - TYPE (Inter) - */
+    body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; font-feature-settings: 'cv11', 'ss01'; }
+    h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
   </style>
 </head>
 <body>
@@ -192,11 +209,11 @@
   <h1>Transform Your Roof<br><span>With a Fresh Paint Upgrade</span></h1>
   <p class="hero-sub"><strong>Tired of a faded, ageing roof?</strong> Our professional wash &amp; paint process restores and protects your roof, at a price you'll love.</p>
   <a href="#quote" class="hero-btn">Get My Free Roof Quote &rarr;</a>
-  <p class="hero-small">&#8987; Takes less than 60 seconds &middot; No obligation &middot; 100% free</p>
+  <p class="hero-small"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Takes less than 60 seconds &middot; No obligation &middot; 100% free</p>
   <div class="hero-stats">
     <div class="hero-stat"><div class="hero-stat-num">100+</div><div class="hero-stat-label">Roofs Painted</div></div>
     <div class="hero-divider"></div>
-    <div class="hero-stat"><div class="hero-stat-num">5&#9733;</div><div class="hero-stat-label">Google Rating</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">5<svg class="i i-stat" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><div class="hero-stat-label">Google Rating</div></div>
     <div class="hero-divider"></div>
     <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Local &amp; In-House</div></div>
     <div class="hero-divider"></div>
@@ -205,11 +222,11 @@
 </section>
 
 <div class="trust-bar">
-  <div class="trust-item">&#128205; Gold Coast Locals</div>
-  <div class="trust-item">&#128295; In-House Team Only</div>
-  <div class="trust-item">&#128176; Affordable Pricing</div>
-  <div class="trust-item">&#129309; Obligation-Free Quotes</div>
-  <div class="trust-item">&#11088; 5-Star Rated</div>
+  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Gold Coast Locals</div>
+  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg> In-House Team Only</div>
+  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Affordable Pricing</div>
+  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg> Obligation-Free Quotes</div>
+  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 5-Star Rated</div>
 </div>
 
 <section class="survey-section" id="quote">
@@ -229,14 +246,14 @@
           <div class="survey-hint">Select the option that best describes your roof material.</div>
           <div class="opts" id="g1">
             <button class="opt" data-v="Tile">
-              <span class="opt-emoji">&#127968;</span>
+              <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
               <div class="opt-txt"><div class="opt-title">Tile Roof</div><div class="opt-desc">Terracotta, concrete, or slate tiles</div></div>
-              <div class="opt-chk">&#10003;</div>
+              <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
             <button class="opt" data-v="Tin / Colorbond">
-              <span class="opt-emoji">&#128297;</span>
+              <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="16" height="6" rx="2"/><path d="M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="8" y="16" width="4" height="6" rx="1"/></svg></span>
               <div class="opt-txt"><div class="opt-title">Tin / Colorbond Roof</div><div class="opt-desc">Metal, corrugated iron, or Colorbond steel</div></div>
-              <div class="opt-chk">&#10003;</div>
+              <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
           </div>
           <div class="snav"><button class="btn-next" id="n1" disabled>Next Step &rarr;</button></div>
@@ -248,14 +265,14 @@
           <div class="survey-hint">Select the option that best matches what you need.</div>
           <div class="opts" id="g2">
             <button class="opt" data-v="Roof Painting Only">
-              <span class="opt-emoji">&#127912;</span>
+              <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="16" height="6" rx="2"/><path d="M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="8" y="16" width="4" height="6" rx="1"/></svg></span>
               <div class="opt-txt"><div class="opt-title">Roof Painting Only</div><div class="opt-desc">Full wash and repaint of my roof</div></div>
-              <div class="opt-chk">&#10003;</div>
+              <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
             <button class="opt" data-v="Roof + Gutters">
-              <span class="opt-emoji">&#127969;</span>
+              <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
               <div class="opt-txt"><div class="opt-title">Roof + Gutters</div><div class="opt-desc">Roof painting plus gutter painting</div></div>
-              <div class="opt-chk">&#10003;</div>
+              <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
           </div>
           <div class="snav">
@@ -278,17 +295,17 @@
           </div>
           <div class="snav">
             <button class="btn-back" id="b3">&larr; Back</button>
-            <button class="btn-next" id="n3" disabled>&#127881; Get My Free Quote</button>
+            <button class="btn-next" id="n3" disabled>Get My Free Quote</button>
           </div>
         </div>
 
         <div id="p4" class="pane">
           <div class="ty">
-            <div class="ty-icon">&#127881;</div>
+            <div class="ty-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
             <h2>You're All Set!</h2>
             <p>Thanks! One of our friendly Gold Coast team members will be in touch very shortly with your personalised roof painting quote.</p>
             <p style="font-weight:600;color:var(--charcoal);">Can't wait? Call us now:</p>
-            <a href="tel:0406665708" class="ty-call">&#128222; 0406 665 708</a>
+            <a href="tel:0406665708" class="ty-call"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0406 665 708</a>
           </div>
         </div>
 
@@ -316,23 +333,23 @@
       <h2 class="section-title">Gold Coast's<br>Trusted Roof<br>Painters</h2>
       <p class="section-sub">Every roof is painted by our in-house team, locals who take pride in their work.</p>
       <div class="why-points">
-        <div class="why-point"><div class="why-icon">&#128205;</div><div class="why-point-text"><h4>100% Gold Coast Local</h4><p>We live, work, and operate right here on the Gold Coast. No interstate crews, no strangers at your door.</p></div></div>
-        <div class="why-point"><div class="why-icon">&#128295;</div><div class="why-point-text"><h4>In-House Team Only</h4><p>We never subcontract. Your roof is painted by our own trained painters, same quality every time.</p></div></div>
-        <div class="why-point"><div class="why-icon">&#128176;</div><div class="why-point-text"><h4>Affordable, Upfront Pricing</h4><p>No hidden fees. No upsells on the day. What we quote is what you pay.</p></div></div>
-        <div class="why-point"><div class="why-icon">&#127737;</div><div class="why-point-text"><h4>Weather Protection That Lasts</h4><p>Our premium paints protect your roof from harsh Queensland sun, storms, and salt air.</p></div></div>
-        <div class="why-point"><div class="why-icon">&#129309;</div><div class="why-point-text"><h4>Obligation-Free Quotes</h4><p>Get a detailed, honest quote with zero pressure. We'll never hassle you.</p></div></div>
+        <div class="why-point"><div class="why-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="why-point-text"><h4>100% Gold Coast Local</h4><p>We live, work, and operate right here on the Gold Coast. No interstate crews, no strangers at your door.</p></div></div>
+        <div class="why-point"><div class="why-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div class="why-point-text"><h4>In-House Team Only</h4><p>We never subcontract. Your roof is painted by our own trained painters, same quality every time.</p></div></div>
+        <div class="why-point"><div class="why-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="why-point-text"><h4>Affordable, Upfront Pricing</h4><p>No hidden fees. No upsells on the day. What we quote is what you pay.</p></div></div>
+        <div class="why-point"><div class="why-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><div class="why-point-text"><h4>Weather Protection That Lasts</h4><p>Our premium paints protect your roof from harsh Queensland sun, storms, and salt air.</p></div></div>
+        <div class="why-point"><div class="why-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></div><div class="why-point-text"><h4>Obligation-Free Quotes</h4><p>Get a detailed, honest quote with zero pressure. We'll never hassle you.</p></div></div>
       </div>
     </div>
     <div style="display:flex;flex-direction:column;gap:20px;">
       <div class="rating-card">
-        <div style="font-size:40px;margin-bottom:10px;">&#11088;&#11088;&#11088;&#11088;&#11088;</div>
-        <div style="font-family:'Barlow Condensed',sans-serif;font-size:60px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
+        <div style="font-size:40px;margin-bottom:10px;"><span class="stars-row"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+        <div style="font-family:'Inter',system-ui,sans-serif;font-size:60px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
         <div style="color:white;font-size:19px;font-weight:600;margin:10px 0 4px;">Google Reviews</div>
         <div style="color:#666;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Verified Customer Ratings</div>
       </div>
       <div class="rating-card">
-        <div style="font-size:40px;margin-bottom:10px;">&#11088;&#11088;&#11088;&#11088;&#11088;</div>
-        <div style="font-family:'Barlow Condensed',sans-serif;font-size:60px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
+        <div style="font-size:40px;margin-bottom:10px;"><span class="stars-row"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
+        <div style="font-family:'Inter',system-ui,sans-serif;font-size:60px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
         <div style="color:white;font-size:19px;font-weight:600;margin:10px 0 4px;">Local Search Reviews</div>
         <div style="color:#666;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Verified Customer Ratings</div>
       </div>
@@ -377,7 +394,7 @@
     document.getElementById('quote').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  // Grid 1 — roof type
+  // Grid 1: roof type
   document.getElementById('g1').addEventListener('click', function (e) {
     var btn = e.target.closest('.opt');
     if (!btn) return;
@@ -387,7 +404,7 @@
     document.getElementById('n1').disabled = false;
   });
 
-  // Grid 2 — service
+  // Grid 2: service
   document.getElementById('g2').addEventListener('click', function (e) {
     var btn = e.target.closest('.opt');
     if (!btn) return;
@@ -450,7 +467,7 @@
     };
 
     // Hard gate: Australian numbers only; silently drop SEO / marketing pitches.
-    if (!payload.phone) { btn.textContent = '\uD83C\uDF89 Get My Free Quote'; checkForm(); return; }
+    if (!payload.phone) { btn.textContent = 'Get My Free Quote'; checkForm(); return; }
     if (document.getElementById('fWebsite').value || SpamGuard.containsBlockedTerms(payload.name, payload.email, payload.suburb)) { finish(); return; }
 
     fetch('https://hook.eu2.make.com/149ptmxvjd7vqrpwy1peek8ab7papa65', {
