@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us | Stanley's Painting Services</title>
   <meta name="description" content="Get in touch with Stanley's Painting Services. Call, email or send a message. Gold Coast local painters. 0406 665 708.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stanley's Painting Services">
+  <meta property="og:title" content="Contact Us | Stanley's Painting Services">
+  <meta property="og:description" content="Get in touch with Stanley's Painting Services. Call, email or send a message. Gold Coast local painters. 0406 665 708.">
+  <meta property="og:url" content="https://www.stanleyspainting.com.au/contact.html">
+  <meta property="og:image" content="https://www.stanleyspainting.com.au/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fafaf8">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -38,33 +48,30 @@
   <link rel="stylesheet" href="css/site.css">
   <style>
 .page-hero p { max-width: 500px; }
-.contact-section { padding: 90px 24px; max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: start; }
-.contact-info { ; }
+.contact-section { padding: var(--space-section) 24px; max-width: var(--content); margin: 0 auto; display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(40px, 6vw, 80px); align-items: start; }
 .section-title { font-size: clamp(32px, 4vw, 48px); }
 .section-sub { font-size: 16px; line-height: 1.7; margin-bottom: 40px; }
 .contact-item { display: flex; align-items: flex-start; gap: 20px; margin-bottom: 28px; }
-.contact-icon { width: 48px; height: 48px; background: rgba(246,158,61,0.1); border: 1px solid rgba(246,158,61,0.25); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+.contact-icon { width: 48px; height: 48px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; box-shadow: var(--shadow-sm); }
 .contact-item-text h3 { font-size: 15px; font-weight: 600; color: var(--charcoal); margin-bottom: 4px; }
 .contact-item-text a, .contact-item-text p { color: var(--text-muted); font-size: 15px; text-decoration: none; line-height: 1.6; }
-.contact-item-text a:hover { color: var(--orange); }
-.hours-card { background: var(--charcoal); border-radius: 16px; padding: 32px 28px; margin-top: 40px; }
+.contact-item-text a:hover { color: var(--orange-ink); }
+.hours-card { background: var(--charcoal); border-radius: var(--radius-md); padding: 32px 28px; margin-top: 40px; box-shadow: var(--shadow-md); }
 .hours-card h3 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 22px; font-weight: 700; color: white; margin-bottom: 20px; }
 .hours-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #2a2a2a; }
 .hours-row:last-child { border-bottom: none; }
-.hours-day { color: #888; font-size: 14px; }
+.hours-day { color: #a3a3a3; font-size: 14px; }
 .hours-time { color: white; font-size: 14px; font-weight: 600; }
 .hours-time.closed { color: #9a9a9a; font-weight: 400; }
-.contact-form-wrap { ; }
-.form-card { background: white; border: 1px solid var(--border); border-radius: 20px; padding: 48px 44px; box-shadow: 0 20px 60px rgba(0,0,0,0.07); }
+.form-card { background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: clamp(32px, 4vw, 52px); box-shadow: var(--shadow-lg); }
 .form-card h3 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 28px; font-weight: 700; color: var(--charcoal); margin-bottom: 6px; }
 .form-card p { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
-.form-group input, .form-group textarea { border: 2px solid var(--border); border-radius: 10px; padding: 14px 18px; font-size: 15px; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 400; transition: border-color 0.2s; outline: none; background: #fafaf8; color: var(--charcoal); width: 100%; }
-.form-group input:focus, .form-group textarea:focus { border-color: var(--orange); background: white; }
-.form-group input::placeholder, .form-group textarea::placeholder { color: #bbb; }
+.form-group input, .form-group textarea { border: 1px solid #d9d2c7; border-radius: var(--radius-sm); padding: 14px 16px; font-size: 16px; font-family: inherit; font-weight: 400; transition: border-color 0.2s, box-shadow 0.2s, background 0.2s; outline: none; background: #fff; color: var(--charcoal); width: 100%; }
+.form-group input:focus, .form-group textarea:focus { border-color: var(--orange-ink); box-shadow: 0 0 0 4px rgba(246,158,61,0.18); }
+.form-group input::placeholder, .form-group textarea::placeholder { color: #6f6a63; }
 .form-group textarea { resize: vertical; min-height: 130px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.btn-submit { width: 100%; padding: 16px 24px; background: var(--orange); color: var(--on-orange); border: none; border-radius: 10px; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; transition: background 0.2s; margin-top: 4px; }
-.btn-submit:hover { background: var(--orange-dark); }
+.btn-submit { width: 100%; padding: 17px 24px; font-family: inherit; font-size: 16px; margin-top: 4px; }
 .form-success { display: none; text-align: center; padding: 40px 20px; }
 .form-success .success-icon { font-size: 52px; margin-bottom: 16px; display: block; animation: pop-in 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) both; }
 .form-success h3 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 32px; font-weight: 800; color: var(--charcoal); margin-bottom: 10px; }
@@ -76,6 +83,7 @@
   .form-card { padding: 32px 24px; }
   .form-row { grid-template-columns: 1fr; }
 }
+.contact-section { padding-bottom: 0; }
   </style>
 </head>
 <body>
@@ -83,23 +91,23 @@
 
 <!-- HEADER -->
 <header>
-  <a href="/"><img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO.png" alt="Stanley's Painting Services"></a>
+  <a href="/"><img src="img/logo.png" width="55" height="44" alt="Stanley's Painting Services"></a>
   <nav aria-label="Main">
     <a href="/">Home</a>
     <a href="/services.html">Services</a>
-    <a href="/service-areas.html">Service Areas</a>
+    <a href="/service-areas.html">Service areas</a>
     <a href="/contact.html" class="active" aria-current="page">Contact</a>
   </nav>
-  <a href="/get-a-quote.html" class="header-cta">Get Free Quote →</a>
+  <a href="/get-a-quote.html" class="header-cta">Get a free quote →</a>
   <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
     <span></span><span></span><span></span>
   </button>
   <div class="mobile-nav" id="mobile-nav">
     <a href="/">Home</a>
     <a href="/services.html">Services</a>
-    <a href="/service-areas.html">Service Areas</a>
+    <a href="/service-areas.html">Service areas</a>
     <a href="/contact.html" class="active" aria-current="page">Contact</a>
-    <a href="/get-a-quote.html" class="mobile-cta">Get Free Quote →</a>
+    <a href="/get-a-quote.html" class="mobile-cta">Get a free quote →</a>
   </div>
 </header>
 
@@ -107,9 +115,12 @@
 
 <!-- PAGE HERO -->
 <section class="page-hero">
-  <div class="section-label">Get In Touch</div>
-  <h1>Contact <span>Stanley's Painting</span></h1>
-  <p>Have a question or ready to book? We'd love to hear from you. Get in touch and we'll respond promptly.</p>
+  <div class="page-hero-text">
+    <div class="section-label">Get in touch</div>
+    <h1>Contact <span>Stanley's Painting</span></h1>
+    <p>Have a question or ready to book? We'd love to hear from you. Get in touch and we'll respond promptly.</p>
+  </div>
+  <div class="page-hero-media" style="--img: url('/img/home-exterior.webp')" aria-hidden="true"></div>
 </section>
 
 <!-- CONTACT SECTION -->
@@ -117,7 +128,7 @@
 
   <!-- Info -->
   <div class="contact-info">
-    <div class="section-label">Contact Details</div>
+    <div class="section-label">Contact details</div>
     <h2 class="section-title">Let's talk<br>about your<br>project</h2>
     <p class="section-sub">Simply fill out the form and our team will shortly be in touch.</p>
 
@@ -141,7 +152,7 @@
       <div class="contact-icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
       <div class="contact-item-text">
         <h3>Service area</h3>
-        <p>Gold Coast &amp; Surrounding Areas, QLD</p>
+        <p>Gold Coast &amp; surrounding areas, QLD</p>
       </div>
     </div>
 
@@ -173,24 +184,24 @@
           <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;"><label for="fwebsite">Website</label><input type="text" id="fwebsite" name="website" tabindex="-1" autocomplete="off"></div>
           <div class="form-row">
             <div class="form-group">
-              <label for="fname">Your Name <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
+              <label for="fname">Your name <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
               <input type="text" id="fname" name="name" placeholder="e.g. John Smith" required>
             </div>
             <div class="form-group">
-              <label for="fphone">Phone Number <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
+              <label for="fphone">Phone number <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
               <input type="tel" id="fphone" name="phone" placeholder="e.g. 0412 345 678" required>
               <div id="phoneError" style="display:none;color:#c0392b;font-size:13px;margin-top:6px;">Please enter a valid Australian phone number (e.g. 0412 345 678 or +61 412 345 678).</div>
             </div>
           </div>
           <div class="form-group">
-            <label for="femail">Email Address <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
+            <label for="femail">Email address <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
             <input type="email" id="femail" name="email" placeholder="e.g. john@email.com" required>
           </div>
           <div class="form-group">
-            <label for="fmessage">Your Message <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
+            <label for="fmessage">Your message <span style="color:var(--orange-ink)" aria-hidden="true">*</span></label>
             <textarea id="fmessage" name="message" placeholder="Tell us about your project, any questions you have, or a good time to call..." required></textarea>
           </div>
-          <button type="submit" class="btn-submit" id="submitBtn">Send Message →</button>
+          <button type="submit" class="btn-submit" id="submitBtn">Send message →</button>
         </form>
       </div>
 
@@ -209,7 +220,7 @@
 <section class="bottom-cta">
   <h2>Ready for a<br>free quote?</h2>
   <p>Answer a few quick questions and we'll get back to you with a personalised quote.</p>
-  <a href="/get-a-quote.html" class="btn-dark">Get a Free Quote →</a>
+  <a href="/get-a-quote.html" class="btn-dark">Get a free quote →</a>
 </section>
 
 </main>
@@ -218,7 +229,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO-WHITE.png" alt="Stanley's Painting Services" loading="lazy" decoding="async">
+      <img src="img/logo-white.png" width="50" height="40" alt="Stanley's Painting Services" loading="lazy" decoding="async">
       <p>Professional painting services across the Gold Coast. Exterior, interior, roof and driveway painting by locals who take pride in every job.</p>
       <a href="tel:0406665708" class="footer-contact-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0406 665 708</a>
       <a href="mailto:contact@stanleyspainting.com.au" class="footer-contact-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> contact@stanleyspainting.com.au</a>
@@ -226,18 +237,18 @@
     </div>
     <div class="footer-col">
       <h2>Services</h2>
-      <a href="/services.html">Exterior Painting</a>
-      <a href="/services.html">Interior Painting</a>
-      <a href="/services.html">Roof Painting</a>
-      <a href="/services.html">Driveway Painting</a>
+      <a href="/services.html">Exterior painting</a>
+      <a href="/services.html">Interior painting</a>
+      <a href="/services.html">Roof painting</a>
+      <a href="/services.html">Driveway painting</a>
     </div>
     <div class="footer-col">
       <h2>Company</h2>
       <a href="/">Home</a>
       <a href="/services.html">Services</a>
-      <a href="/service-areas.html">Service Areas</a>
+      <a href="/service-areas.html">Service areas</a>
       <a href="/contact.html">Contact</a>
-      <a href="/get-a-quote.html">Get a Quote</a>
+      <a href="/get-a-quote.html">Get a quote</a>
     </div>
   </div>
   <div class="footer-bottom">

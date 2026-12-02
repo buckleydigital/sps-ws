@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Roof Painting Gold Coast | Stanley's Painting Services</title>
   <meta name="description" content="Get your roof professionally painted by Gold Coast locals. Wash and paint process, affordable pricing, obligation-free quotes. Stanley's Painting Services.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stanley's Painting Services">
+  <meta property="og:title" content="Roof Painting Gold Coast | Stanley's Painting Services">
+  <meta property="og:description" content="Get your roof professionally painted by Gold Coast locals. Wash and paint process, affordable pricing, obligation-free quotes. Stanley's Painting Services.">
+  <meta property="og:url" content="https://www.stanleyspainting.com.au/roof-painting-26.html">
+  <meta property="og:image" content="https://www.stanleyspainting.com.au/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fafaf8">
 
   <!-- Meta Pixel -->
   <script>
@@ -28,103 +38,83 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/site.css">
   <style>
-header { background: var(--charcoal); padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 20px rgba(0,0,0,0.4); }
-.hero { background: var(--charcoal); position: relative; overflow: hidden; padding: 70px 24px 80px; text-align: center; }
-.hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 80% 60% at 50% 120%, rgba(246,158,61,0.25) 0%, transparent 70%), radial-gradient(ellipse 40% 40% at 80% -10%, rgba(246,158,61,0.15) 0%, transparent 60%); }
-.hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(246,158,61,0.15); border: 1px solid rgba(246,158,61,0.4); color: var(--orange-light); padding: 6px 16px; border-radius: 100px; font-size: 13px; font-weight: 500; letter-spacing: 0.5px; margin-bottom: 28px; position: relative; }
+.hero-badge { display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; background: #fff; border: 1px solid rgba(246,158,61,0.45); color: var(--orange-ink); padding: 6px 16px; border-radius: var(--radius-pill); font-size: 13px; font-weight: 600; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
 .hero-badge .dot { width: 7px; height: 7px; background: var(--orange); border-radius: 50%; animation: blink 2s infinite; }
 @keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(0.8)} }
-.hero h1 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: clamp(42px, 7vw, 80px); line-height: 1.08; color: white; letter-spacing: -0.025em; position: relative; margin-bottom: 24px; }
-.hero h1 span { color: var(--orange); display: block; }
-.hero-sub { font-size: clamp(16px, 2.5vw, 20px); color: #aaa; max-width: 560px; margin: 0 auto 40px; line-height: 1.6; position: relative; }
-.hero-sub strong { color: white; font-weight: 600; }
-.hero-btn { display: inline-block; background: var(--orange); color: var(--on-orange); padding: 18px 44px; border-radius: 8px; font-size: 18px; font-weight: 700; text-decoration: none; position: relative; transition: all 0.2s; animation: glow 3s ease-in-out infinite; }
-@keyframes glow { 0%,100%{box-shadow:0 8px 30px rgba(246,158,61,0.4)} 50%{box-shadow:0 8px 50px rgba(246,158,61,0.7)} }
-.hero-btn:hover { background: var(--orange-dark); transform: translateY(-2px); }
-.hero-small { margin-top: 16px; color: #a3a3a3; font-size: 13px; position: relative; }
-.hero-stats { display: flex; justify-content: center; gap: 40px; margin-top: 60px; position: relative; flex-wrap: wrap; }
-.hero-stat { text-align: center; }
-.hero-stat-num { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 900; font-size: 44px; color: var(--orange); line-height: 1; }
-.hero-stat-label { color: #888; font-size: 13px; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
-.hero-divider { width: 1px; height: 50px; background: #333; align-self: center; }
-.trust-bar { background: var(--orange); padding: 16px 24px; display: flex; align-items: center; justify-content: center; gap: 32px; flex-wrap: wrap; }
-.trust-item { display: flex; align-items: center; gap: 8px; color: var(--on-orange); font-weight: 600; font-size: 14px; }
-.survey-section { padding: 90px 24px; background: var(--light-bg); position: relative; }
-.survey-section::before { content: ''; position: absolute; top: -60px; left: 50%; transform: translateX(-50%); width: min(800px, 100%); height: 300px; background: radial-gradient(ellipse, rgba(246,158,61,0.1) 0%, transparent 70%); pointer-events: none; }
+.hero h1 { font-weight: 800; }
+.hero h1 span { display: block; }
+.roof-hero .hero-sub { font-size: clamp(16px, 1.6vw, 18px); color: #555; max-width: 500px; margin: 0 0 32px; line-height: 1.65; }
+.hero-sub strong { color: var(--charcoal); font-weight: 600; }
+.hero-btn { display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; padding: 18px 34px; font-size: 17px; }
+.roof-hero .hero-small { margin-top: 14px; color: #666; font-size: 13px; display: flex; align-items: center; gap: 6px; }
+.hero-stats { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 20px 32px; margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--border); }
+.hero-stat { text-align: left; }
+.hero-stat-num { font-weight: 800; font-size: 30px; color: var(--charcoal); line-height: 1; letter-spacing: -0.03em; }
+.hero-stat-label { color: #666; font-size: 13px; margin-top: 6px; font-weight: 500; }
+.hero-divider { display: none; }
+.survey-section { padding: var(--space-section) 24px; position: relative; }
 .survey-wrap { max-width: 640px; margin: 0 auto; position: relative; z-index: 1; }
 .survey-header { text-align: center; margin-bottom: 48px; }
-.survey-card { background: white; border-radius: 20px; box-shadow: 0 20px 80px rgba(0,0,0,0.1); overflow: hidden; }
-.progress-bar { height: 5px; background: #f0ede8; }
-.progress-fill { height: 100%; background: var(--orange); width: 33%; transition: width 0.5s cubic-bezier(0.4,0,0.2,1); }
-.survey-body { padding: 48px 44px; }
-.step-ind { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange-ink); margin-bottom: 12px; }
+.survey-card { background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; }
+.progress-bar { height: 4px; background: #f0ede8; margin: 28px 44px 0; border-radius: 4px; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--orange); width: 33%; border-radius: 4px; transition: width 0.6s var(--ease); }
+.survey-body { padding: 36px 44px 44px; }
+.step-ind { font-size: 13px; font-weight: 600; color: var(--text-muted); margin-bottom: 10px; }
 .survey-q { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 32px; font-weight: 700; color: var(--charcoal); margin-bottom: 8px; line-height: 1.1; }
 .survey-hint { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
 .opts { display: grid; gap: 14px; }
-.opt { border: 2px solid var(--border); border-radius: 12px; padding: 20px 24px; cursor: pointer; transition: border-color 0.2s, background 0.2s; display: flex; align-items: center; gap: 16px; background: white; text-align: left; width: 100%; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
-.opt:hover { border-color: var(--orange); background: rgba(246,158,61,0.04); }
-.opt.sel { border-color: var(--orange); background: rgba(246,158,61,0.08); }
-.opt-emoji { font-size: 28px; width: 40px; text-align: center; flex-shrink: 0; pointer-events: none; }
+.opt { border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px 20px; cursor: pointer; display: flex; align-items: center; gap: 16px; background: white; text-align: left; width: 100%; font-family: inherit; box-shadow: var(--shadow-sm); transition: border-color 0.2s, box-shadow 0.25s var(--ease), transform 0.2s var(--ease), background 0.2s; }
+.opt:hover { border-color: #d6cdbf; box-shadow: var(--shadow-md); transform: translateY(-1px); }
+.opt.sel { border-color: var(--orange); background: #fffaf4; box-shadow: 0 0 0 3px rgba(246,158,61,0.22), var(--shadow-md); }
+.opt-emoji { font-size: 22px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-sm); background: #fff7ee; border: 1px solid #f6e3cc; flex-shrink: 0; pointer-events: none; }
 .opt-txt { flex: 1; pointer-events: none; }
 .opt-title { font-weight: 600; font-size: 16px; color: var(--charcoal); margin-bottom: 2px; }
 .opt-desc { font-size: 13px; color: var(--text-muted); }
-.opt-chk { width: 24px; height: 24px; border: 2px solid var(--border); border-radius: 50%; flex-shrink: 0; transition: all 0.2s; display: flex; align-items: center; justify-content: center; font-size: 12px; color: transparent; pointer-events: none; }
+.opt-chk { width: 24px; height: 24px; border: 1.5px solid #d9d2c7; border-radius: 50%; flex-shrink: 0; transition: background 0.2s, border-color 0.2s; display: flex; align-items: center; justify-content: center; color: transparent; pointer-events: none; }
 .opt.sel .opt-chk { background: var(--orange); border-color: var(--orange); color: var(--on-orange); }
 .form-grid { display: grid; gap: 16px; }
 .fg { display: flex; flex-direction: column; gap: 6px; }
-.fg label { font-size: 13px; font-weight: 600; color: var(--charcoal); letter-spacing: 0.3px; }
-.fg input { border: 2px solid var(--border); border-radius: 10px; padding: 14px 18px; font-size: 16px; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 400; outline: none; background: #fafaf8; color: var(--charcoal); transition: border-color 0.2s; }
-.fg input:focus { border-color: var(--orange); background: white; }
-.fg input::placeholder { color: #bbb; }
+.fg label { font-size: 13px; font-weight: 600; color: var(--charcoal); }
+.fg input { border: 1px solid #d9d2c7; border-radius: var(--radius-sm); padding: 15px 16px; font-size: 16px; font-family: inherit; font-weight: 400; outline: none; background: #fff; color: var(--charcoal); transition: border-color 0.2s, box-shadow 0.2s; }
+.fg input:focus { border-color: var(--orange-ink); box-shadow: 0 0 0 4px rgba(246,158,61,0.18); }
+.fg input::placeholder { color: #6f6a63; }
 .snav { display: flex; gap: 12px; margin-top: 32px; }
-.btn-back { padding: 14px 24px; border: 2px solid var(--border); border-radius: 10px; background: white; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 600; color: var(--text-muted); transition: all 0.2s; }
-.btn-back:hover { border-color: #aaa; color: var(--charcoal); }
-.btn-next { flex: 1; padding: 16px 24px; background: var(--orange); color: var(--on-orange); border: none; border-radius: 10px; cursor: pointer; font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; transition: background 0.2s; }
-.btn-next:hover:not(:disabled) { background: var(--orange-dark); }
-.btn-next:disabled { opacity: 0.4; cursor: not-allowed; }
+.btn-back { padding: 15px 22px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: white; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; color: var(--ink-2); transition: border-color 0.2s, background 0.2s; }
+.btn-back:hover { border-color: #cfc7bb; background: #faf8f5; }
+.btn-next { flex: 1; padding: 16px 24px; font-family: inherit; font-size: 16px; }
+.btn-next:disabled { opacity: 0.45; cursor: not-allowed; box-shadow: none; }
 .pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
-.pill { background: rgba(246,158,61,0.1); border: 1px solid rgba(246,158,61,0.3); color: var(--orange-ink); padding: 5px 14px; border-radius: 100px; font-size: 13px; font-weight: 600; }
+.pill { background: #fff7ee; border: 1px solid #f6e3cc; color: var(--orange-ink); padding: 5px 12px; border-radius: var(--radius-pill); font-size: 13px; font-weight: 600; }
 .pane { display: none; }
 .pane.on { display: block; animation: si 0.35s cubic-bezier(0.4,0,0.2,1) both; }
 @keyframes si { from{opacity:0;transform:translateX(28px)} to{opacity:1;transform:translateX(0)} }
 .ty { text-align: center; padding: 60px 44px; }
-.ty-icon { width: 80px; height: 80px; background: rgba(246,158,61,0.1); border: 2px solid rgba(246,158,61,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 36px; margin: 0 auto 28px; animation: pop 0.5s cubic-bezier(0.175,0.885,0.32,1.275) both; }
+.ty-icon { width: 80px; height: 80px; background: #fff7ee; border: 1px solid #f6e3cc; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 36px; margin: 0 auto 28px; animation: pop 0.5s cubic-bezier(0.175,0.885,0.32,1.275) both; }
 @keyframes pop { from{transform:scale(0);opacity:0} to{transform:scale(1);opacity:1} }
 .ty h2 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 40px; font-weight: 800; color: var(--charcoal); margin-bottom: 12px; }
 .ty p { color: var(--text-muted); font-size: 16px; line-height: 1.7; max-width: 380px; margin: 0 auto 20px; }
-.ty-call { display: inline-block; background: var(--charcoal); color: white; padding: 14px 32px; border-radius: 8px; font-size: 18px; font-weight: 700; text-decoration: none; margin-top: 8px; }
-.process { padding: 90px 24px; max-width: 1100px; margin: 0 auto; }
-.section-label { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--orange-ink); margin-bottom: 12px; }
-.section-title { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 56px); line-height: 1.08; letter-spacing: -0.025em; color: var(--charcoal); margin-bottom: 16px; }
-.section-sub { color: var(--text-muted); font-size: 17px; max-width: 500px; line-height: 1.6; margin-bottom: 60px; }
-.process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2px; }
-.step { background: white; padding: 40px 32px; border: 1px solid var(--border); transition: all 0.3s; }
-.step:first-child { border-radius: 12px 0 0 12px; }
-.step:last-child { border-radius: 0 12px 12px 0; }
-.step:hover { background: var(--charcoal); border-color: var(--charcoal); }
-.step:hover .step-num { color: var(--orange); }
-.step:hover .step-h, .step:hover .step-p { color: white; }
-.step-num { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 72px; font-weight: 900; color: #f0ede8; line-height: 1; margin-bottom: 16px; transition: color 0.3s; }
-.step-h { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 26px; font-weight: 700; margin-bottom: 10px; transition: color 0.3s; }
+.ty-call { display: inline-flex; align-items: center; gap: 10px; background: var(--charcoal); color: white; padding: 15px 30px; border-radius: var(--radius-sm); font-size: 18px; font-weight: 700; text-decoration: none; margin-top: 8px; }
+.process { padding: 0 24px var(--space-section); max-width: var(--content); margin: 0 auto; }
+.process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.step { background: white; padding: 36px 30px; border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+.step:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.step:hover .step-num { color: var(--orange-light); }
+.step-num { font-size: 56px; font-weight: 800; color: #ece7df; line-height: 1; margin-bottom: 20px; letter-spacing: -0.04em; transition: color 0.3s; }
+.step-h { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
 .step-p { font-size: 15px; color: var(--text-muted); line-height: 1.6; transition: color 0.3s; }
-.why { background: var(--charcoal); padding: 90px 24px; }
-.why-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.why { padding: var(--space-section) clamp(24px, 5vw, 72px); }
+.why-inner { max-width: var(--content); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
 .why .section-title { color: white; }
-.why .section-sub { color: #888; }
 .why-points { display: flex; flex-direction: column; gap: 24px; margin-top: 8px; }
 .why-point { display: flex; gap: 20px; align-items: flex-start; }
-.why-icon { width: 44px; height: 44px; background: rgba(246,158,61,0.15); border: 1px solid rgba(246,158,61,0.3); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.why-icon { width: 44px; height: 44px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
 .why-point-text h3 { color: white; font-size: 16px; font-weight: 600; margin-bottom: 4px; }
-.why-point-text p { color: #888; font-size: 14px; line-height: 1.6; }
-.rating-card { background: rgba(246,158,61,0.08); border: 1px solid rgba(246,158,61,0.2); border-radius: 16px; padding: 40px; text-align: center; }
-.bottom-cta { background: var(--orange); padding: 80px 24px; text-align: center; }
-.bottom-cta h2 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: clamp(40px,6vw,70px); font-weight: 800; color: var(--on-orange); line-height: 1.08; margin-bottom: 16px; }
-.bottom-cta p { color: #3a2a18; font-size: 17px; margin-bottom: 32px; }
-.btn-dark { display: inline-block; background: var(--charcoal); color: white; padding: 18px 44px; border-radius: 8px; font-size: 17px; font-weight: 700; text-decoration: none; transition: background 0.2s; }
-.btn-dark:hover { background: #000; }
-footer { background: var(--dark); padding: 32px 24px; text-align: center; }
-footer img { height: 52px; margin: 0 auto 12px; display: block; }
+.why-point-text p { color: #a3a3a3; font-size: 14px; line-height: 1.6; }
+.rating-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-md); padding: 40px; text-align: center; }
+footer { background: var(--dark); padding: 40px 24px; text-align: center; }
+footer img { height: 40px; width: auto; margin: 0 auto 16px; display: block; }
 footer p { color: #9a9a9a; font-size: 13px; margin-bottom: 4px; }
 footer a { color: var(--orange); text-decoration: none; }
 @media (max-width: 768px) {
@@ -142,56 +132,61 @@ footer a { color: var(--orange); text-decoration: none; }
   .survey-q { font-size: 26px; }
 }
 .why-icon .i { width: 20px; height: 20px; }
-.stars-row .i { width: 0.7em; height: 0.7em; }
-.footer-contact-item .i { color: var(--orange); width: 16px; height: 16px; }
-.survey-trust-item .i { color: var(--orange); width: 15px; height: 15px; }
-.option-check .i, .opt-chk .i { width: 14px; height: 14px; stroke-width: 3; }
-h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
-.why .section-label { color: var(--orange); }
 .step-num::before { content: attr(data-n); }
+header { grid-template-columns: 1fr auto; }
+@media (max-width: 900px) { header .header-cta { display: inline-block; } }
+.roof-hero .hero-small .i { color: var(--orange); }
+.survey-header .section-sub { margin: 8px auto 0; }
+.why .section-title { color: white; }
+.trust-item .i { width: 16px; height: 16px; }
+.roof-hero h1 { font-size: clamp(36px, 4.4vw, 58px); }
+@media (max-width: 1100px) { .hero-stats { grid-template-columns: repeat(2, auto); } }
   </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header>
-  <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO-WHITE.png" alt="Stanley's Painting Services">
-  <a href="#quote" class="header-cta">Get Free Quote &rarr;</a>
+  <img src="img/logo.png" width="55" height="44" alt="Stanley's Painting Services">
+  <a href="#quote" class="header-cta">Get a free quote &rarr;</a>
 </header>
 
 <main id="main">
 
-<section class="hero">
-  <div class="hero-badge"><span class="dot"></span> Gold Coast Local Business</div>
-  <h1>Transform your roof<br><span>with a fresh paint upgrade</span></h1>
-  <p class="hero-sub"><strong>Tired of a faded, ageing roof?</strong> Our professional wash &amp; paint process restores and protects your roof, at a price you'll love.</p>
-  <a href="#quote" class="hero-btn">Get My Free Roof Quote &rarr;</a>
-  <p class="hero-small"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Takes less than 60 seconds &middot; No obligation &middot; 100% free</p>
-  <div class="hero-stats">
-    <div class="hero-stat"><div class="hero-stat-num">100+</div><div class="hero-stat-label">Roofs Painted</div></div>
-    <div class="hero-divider"></div>
-    <div class="hero-stat"><div class="hero-stat-num">5<svg class="i i-stat" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="sr-only"> stars</span></div><div class="hero-stat-label">Google Rating</div></div>
-    <div class="hero-divider"></div>
-    <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Local &amp; In-House</div></div>
-    <div class="hero-divider"></div>
-    <div class="hero-stat"><div class="hero-stat-num">$0</div><div class="hero-stat-label">Obligation-Free Quotes</div></div>
+<section class="page-hero roof-hero">
+  <div class="page-hero-text">
+    <div class="hero-badge"><span class="dot"></span> Gold Coast local business</div>
+    <h1>Transform your roof<br><span>with a fresh paint upgrade</span></h1>
+    <p class="hero-sub"><strong>Tired of a faded, ageing roof?</strong> Our professional wash &amp; paint process restores and protects your roof, at a price you'll love.</p>
+    <a href="#quote" class="hero-btn">Get my free roof quote &rarr;</a>
+    <p class="hero-small"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Takes less than 60 seconds &middot; No obligation &middot; 100% free</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num num">100+</div><div class="hero-stat-label">Roofs painted</div></div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat"><div class="hero-stat-num num">5<svg class="i i-stat" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="sr-only"> stars</span></div><div class="hero-stat-label">Google rating</div></div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat"><div class="hero-stat-num num">100%</div><div class="hero-stat-label">Local &amp; in-house</div></div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat"><div class="hero-stat-num num">$0</div><div class="hero-stat-label">Obligation-free quotes</div></div>
+    </div>
   </div>
+  <div class="page-hero-media" style="--img: url('/img/roof.webp')" aria-hidden="true"></div>
 </section>
 
 <div class="trust-bar">
-  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Gold Coast Locals</div>
-  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg> In-House Team Only</div>
-  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Affordable Pricing</div>
-  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg> Obligation-Free Quotes</div>
-  <div class="trust-item"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 5-Star Rated</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span> Gold Coast locals</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span> In-house team only</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span> Affordable pricing</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></span> Obligation-free quotes</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> 5-star rated</div>
 </div>
 
 <section class="survey-section" id="quote">
   <div class="survey-wrap">
     <div class="survey-header">
-      <div class="section-label">Free Quote, 60 Seconds</div>
+      <div class="section-label">Free quote in 60 seconds</div>
       <h2 class="section-title">Get your roof<br>quote now</h2>
-      <p style="color:var(--text-muted);font-size:16px;margin-top:8px;">Answer 2 quick questions and we'll be in touch with your personalised quote.</p>
+      <p class="section-sub" style="margin: 8px auto 0;">Answer 2 quick questions and we'll be in touch with your personalised quote.</p>
     </div>
     <div class="survey-card">
       <div class="progress-bar"><div class="progress-fill" id="pBar"></div></div>
@@ -204,16 +199,16 @@ h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
           <div class="opts" id="g1">
             <button class="opt" aria-pressed="false" data-v="Tile">
               <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
-              <div class="opt-txt"><div class="opt-title">Tile Roof</div><div class="opt-desc">Terracotta, concrete, or slate tiles</div></div>
+              <div class="opt-txt"><div class="opt-title">Tile roof</div><div class="opt-desc">Terracotta, concrete, or slate tiles</div></div>
               <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
             <button class="opt" aria-pressed="false" data-v="Tin / Colorbond">
               <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="16" height="6" rx="2"/><path d="M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="8" y="16" width="4" height="6" rx="1"/></svg></span>
-              <div class="opt-txt"><div class="opt-title">Tin / Colorbond Roof</div><div class="opt-desc">Metal, corrugated iron, or Colorbond steel</div></div>
+              <div class="opt-txt"><div class="opt-title">Tin / Colorbond roof</div><div class="opt-desc">Metal, corrugated iron, or Colorbond steel</div></div>
               <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
           </div>
-          <div class="snav"><button class="btn-next" id="n1" disabled>Next Step &rarr;</button></div>
+          <div class="snav"><button class="btn-next" id="n1" disabled>Next step &rarr;</button></div>
         </div>
 
         <div id="p2" class="pane">
@@ -223,18 +218,18 @@ h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
           <div class="opts" id="g2">
             <button class="opt" aria-pressed="false" data-v="Roof Painting Only">
               <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="16" height="6" rx="2"/><path d="M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="8" y="16" width="4" height="6" rx="1"/></svg></span>
-              <div class="opt-txt"><div class="opt-title">Roof Painting Only</div><div class="opt-desc">Full wash and repaint of my roof</div></div>
+              <div class="opt-txt"><div class="opt-title">Roof painting only</div><div class="opt-desc">Full wash and repaint of my roof</div></div>
               <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
             <button class="opt" aria-pressed="false" data-v="Roof + Gutters">
               <span class="opt-emoji"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
-              <div class="opt-txt"><div class="opt-title">Roof + Gutters</div><div class="opt-desc">Roof painting plus gutter painting</div></div>
+              <div class="opt-txt"><div class="opt-title">Roof + gutters</div><div class="opt-desc">Roof painting plus gutter painting</div></div>
               <div class="opt-chk"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             </button>
           </div>
           <div class="snav">
             <button class="btn-back" id="b2">&larr; Back</button>
-            <button class="btn-next" id="n2" disabled>Next Step &rarr;</button>
+            <button class="btn-next" id="n2" disabled>Next step &rarr;</button>
           </div>
         </div>
 
@@ -244,15 +239,15 @@ h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
           <div class="survey-q">Almost done!<br>How should we<br>get in touch?</div>
           <div class="survey-hint">Your details are 100% private and we'll never spam you.</div>
           <div class="form-grid">
-            <div class="fg"><label>Your Full Name</label><input type="text" id="fName" placeholder="e.g. John Smith"></div>
-            <div class="fg"><label>Mobile Number</label><input type="tel" id="fPhone" placeholder="e.g. 0412 345 678"><div id="phoneError" style="display:none;color:#c0392b;font-size:13px;margin-top:6px;">Please enter a valid Australian phone number.</div></div>
-            <div class="fg"><label>Email Address</label><input type="email" id="fEmail" placeholder="e.g. john@email.com"></div>
+            <div class="fg"><label for="fName">Your full name</label><input type="text" id="fName" placeholder="e.g. John Smith"></div>
+            <div class="fg"><label for="fPhone">Mobile number</label><input type="tel" id="fPhone" placeholder="e.g. 0412 345 678"><div id="phoneError" style="display:none;color:#c0392b;font-size:13px;margin-top:6px;">Please enter a valid Australian phone number.</div></div>
+            <div class="fg"><label for="fEmail">Email address</label><input type="email" id="fEmail" placeholder="e.g. john@email.com"></div>
             <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;"><label for="fWebsite">Website</label><input type="text" id="fWebsite" name="website" tabindex="-1" autocomplete="off"></div>
-            <div class="fg"><label>Your Suburb</label><input type="text" id="fSuburb" placeholder="e.g. Robina, Burleigh, Broadbeach..."></div>
+            <div class="fg"><label for="fSuburb">Your suburb</label><input type="text" id="fSuburb" placeholder="e.g. Robina, Burleigh, Broadbeach..."></div>
           </div>
           <div class="snav">
             <button class="btn-back" id="b3">&larr; Back</button>
-            <button class="btn-next" id="n3" disabled>Get My Free Quote</button>
+            <button class="btn-next" id="n3" disabled>Get my free quote</button>
           </div>
         </div>
 
@@ -272,7 +267,7 @@ h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
 </section>
 
 <section class="process">
-  <div class="section-label">How It Works</div>
+  <div class="section-label">How it works</div>
   <h2 class="section-title">Our simple<br>4-step process</h2>
   <p class="section-sub">No shortcuts. No subcontractors. Just a clean, professional finish every time.</p>
   <div class="process-steps">
@@ -301,14 +296,14 @@ h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
       <div class="rating-card">
         <div style="font-size:40px;margin-bottom:10px;"><span class="stars-row" role="img" aria-label="5 out of 5 stars"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
         <div style="font-family:'Inter',system-ui,sans-serif;font-size:60px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
-        <div style="color:white;font-size:19px;font-weight:600;margin:10px 0 4px;">Google Reviews</div>
-        <div style="color:#a3a3a3;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Verified Customer Ratings</div>
+        <div style="color:white;font-size:19px;font-weight:600;margin:10px 0 4px;">Google reviews</div>
+        <div style="color:#a3a3a3;font-size:14px;">Verified customer ratings</div>
       </div>
       <div class="rating-card">
         <div style="font-size:40px;margin-bottom:10px;"><span class="stars-row" role="img" aria-label="5 out of 5 stars"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
         <div style="font-family:'Inter',system-ui,sans-serif;font-size:60px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
-        <div style="color:white;font-size:19px;font-weight:600;margin:10px 0 4px;">Local Search Reviews</div>
-        <div style="color:#a3a3a3;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Verified Customer Ratings</div>
+        <div style="color:white;font-size:19px;font-weight:600;margin:10px 0 4px;">Local search reviews</div>
+        <div style="color:#a3a3a3;font-size:14px;">Verified customer ratings</div>
       </div>
     </div>
   </div>
@@ -317,13 +312,13 @@ h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
 <section class="bottom-cta">
   <h2>Ready to love<br>your roof again?</h2>
   <p>Join hundreds of Gold Coast homeowners who've trusted Stanley's.</p>
-  <a href="#quote" class="btn-dark">Start My Free Quote &rarr;</a>
+  <a href="#quote" class="btn-dark">Start my free quote &rarr;</a>
 </section>
 
 </main>
 
 <footer>
-  <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO-WHITE.png" alt="Stanley's Painting Services" loading="lazy" decoding="async">
+  <img src="img/logo-white.png" width="50" height="40" alt="Stanley's Painting Services" loading="lazy" decoding="async">
   <p>Gold Coast, QLD &middot; <a href="tel:0406665708">0406 665 708</a> &middot; <a href="mailto:contact@stanleyspainting.com.au">contact@stanleyspainting.com.au</a></p>
   <p style="margin-top:12px;">&copy; 2026 Stanley Painting Services PTY LTD. All rights reserved.</p>
   <p>Website by <a href="https://quoteleads.com.au" target="_blank">QuoteLeads</a></p>
@@ -426,7 +421,7 @@ h1, h2, h3, .section-title { letter-spacing: -0.025em !important; }
     };
 
     // Hard gate: Australian numbers only; silently drop SEO / marketing pitches.
-    if (!payload.phone) { btn.textContent = 'Get My Free Quote'; checkForm(); return; }
+    if (!payload.phone) { btn.textContent = 'Get my free quote'; checkForm(); return; }
     if (document.getElementById('fWebsite').value || SpamGuard.containsBlockedTerms(payload.name, payload.email, payload.suburb)) { finish(); return; }
 
     fetch('https://hook.eu2.make.com/149ptmxvjd7vqrpwy1peek8ab7papa65', {

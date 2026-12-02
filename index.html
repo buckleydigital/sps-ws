@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gold Coast Painters | Stanley's Painting Services</title>
   <meta name="description" content="Professional painting services across the Gold Coast. Exterior, interior, roof and driveway painting. Obligation-free quotes. Stanley's Painting Services.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stanley's Painting Services">
+  <meta property="og:title" content="Gold Coast Painters | Stanley's Painting Services">
+  <meta property="og:description" content="Professional painting services across the Gold Coast. Exterior, interior, roof and driveway painting. Obligation-free quotes. Stanley's Painting Services.">
+  <meta property="og:url" content="https://www.stanleyspainting.com.au/">
+  <meta property="og:image" content="https://www.stanleyspainting.com.au/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fafaf8">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -37,13 +47,12 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/site.css">
   <style>
-.hero-wrap { padding: 16px 16px 0; }
-.hero { background: #fff url('sps-exterior.png') center top / 100% auto no-repeat; position: relative; overflow: hidden; padding: clamp(150px, 30vw, 360px) 24px 56px; text-align: center; border: 1px solid var(--border); border-radius: 28px; box-shadow: 0 20px 60px rgba(28,28,30,0.08); }
+.hero-wrap { padding: 16px var(--gutter) 0; }
+.hero { background: #fff url('img/home-exterior.webp') center top / 100% auto no-repeat; position: relative; overflow: hidden; padding: clamp(150px, 30vw, 360px) 24px 56px; text-align: center; border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
 .hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, #fff 0%, #fff calc(100% - clamp(180px, 46vw, 560px)), rgba(255,255,255,0.85) calc(100% - clamp(140px, 36vw, 440px)), rgba(255,255,255,0) calc(100% - clamp(40px, 10vw, 140px))); pointer-events: none; }
 .hero > * { position: relative; }
 @media (min-width: 901px) {
-  .hero-wrap { padding: 16px 20px 0; }
-  .hero { min-height: calc(100svh - 77px - 16px); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; background-size: cover; background-position: center 35%; padding: 120px 48px 48px; }
+  .hero { min-height: calc(100svh - var(--header-h) - 16px); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; background-size: cover; background-position: center 35%; padding: 120px 48px 48px; }
   .hero::before { background: linear-gradient(to top, #fff 0%, #fff 34%, rgba(255,255,255,0.88) 50%, rgba(255,255,255,0.35) 66%, rgba(255,255,255,0) 80%); }
   .hero-stats { margin-top: 40px; padding-top: 28px; width: 100%; max-width: 1100px; }
 }
@@ -54,46 +63,42 @@
 .hero h1 span { color: var(--orange-strong); display: block; }
 .hero-sub { font-size: clamp(16px, 2.2vw, 19px); color: #555; max-width: 580px; margin: 0 auto 36px; line-height: 1.6; }
 .hero-sub strong { color: var(--charcoal); font-weight: 600; }
-.hero-btn { display: inline-block; background: var(--orange); color: var(--on-orange); padding: 18px 40px; border-radius: 10px; font-size: 17px; font-weight: 700; text-decoration: none; transition: all 0.2s; animation: gentle-glow 3s ease-in-out infinite; }
-@keyframes gentle-glow { 0%, 100% { box-shadow: 0 8px 30px rgba(246,158,61,0.35); } 50% { box-shadow: 0 8px 45px rgba(246,158,61,0.55); } }
-.hero-btn:hover { background: var(--orange-dark); transform: translateY(-2px); }
+.hero-btn { display: inline-flex; align-items: center; gap: 8px; padding: 18px 38px; font-size: 17px; }
 .hero-small { margin-top: 16px; color: #666; font-size: 13px; display: flex; align-items: center; justify-content: center; gap: 6px; }
 .hero-small .i { color: var(--orange); }
 .hero-stats { display: flex; justify-content: center; gap: 40px; margin-top: 52px; padding-top: 36px; border-top: 1px solid var(--border); flex-wrap: wrap; }
 .hero-stat { text-align: center; }
-.hero-stat-num { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 40px; color: var(--orange-strong); line-height: 1; letter-spacing: -0.02em; }
-.hero-stat-label { color: #666; font-size: 12px; margin-top: 6px; text-transform: uppercase; letter-spacing: 0.6px; font-weight: 500; }
+.hero-stat-num { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 40px; color: var(--charcoal); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.hero-stat-label { color: #666; font-size: 13px; margin-top: 8px; font-weight: 500; }
 .hero-divider { width: 1px; height: 50px; background: var(--border); align-self: center; }
 @media (max-width: 600px) {
-  .hero-wrap { padding: 12px 12px 0; }
-  .hero { padding-left: 18px; padding-right: 18px; border-radius: 22px; }
+  .hero { padding-left: 18px; padding-right: 18px; }
   .hero-btn { padding: 16px 26px; font-size: 16px; }
   .hero-stats { gap: 24px 32px; }
 }
-.trust-bar { margin-top: 32px; }
-.services-section { padding: 90px 24px; max-width: 1100px; margin: 0 auto; }
+.services-section { padding: var(--space-section) 24px; max-width: var(--content); margin: 0 auto; }
 .section-title { font-size: clamp(34px, 5vw, 56px); }
 .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-.service-card { background: white; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: all 0.3s; text-decoration: none; display: block; color: inherit; }
-.service-card:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.1); border-color: var(--orange); }
-.service-img { height: 220px; background: var(--charcoal); overflow: hidden; }
-.service-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.service-card { background: white; border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; text-decoration: none; display: block; color: inherit; box-shadow: var(--shadow-sm); }
+.service-img { height: 240px; background: var(--charcoal); overflow: hidden; }
+.service-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s var(--ease); }
 .service-card:hover .service-img img { transform: scale(1.05); }
 .service-body { padding: 28px 28px 32px; }
-.service-tag { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange-ink); margin-bottom: 10px; }
-.service-body h3 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 28px; font-weight: 700; color: var(--charcoal); margin-bottom: 10px; }
+.service-tag { font-size: 13px; font-weight: 600; color: var(--orange-ink); margin-bottom: 10px; }
+.service-body h3 { font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 26px; font-weight: 700; color: var(--charcoal); margin-bottom: 10px; line-height: 1.15; }
 .service-body p { font-size: 15px; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
-.service-link { font-size: 14px; font-weight: 600; color: var(--orange-ink); }
-.why { background: var(--charcoal); padding: 90px 24px; }
-.why-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.service-link { font-size: 14px; font-weight: 600; color: var(--orange-ink); display: inline-flex; gap: 6px; transition: gap 0.2s var(--ease); }
+.service-card:hover .service-link { gap: 10px; }
+.why { padding: var(--space-section) clamp(24px, 5vw, 72px); }
+.why-inner { max-width: var(--content); margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
 .why .section-title { color: white; }
-.why .section-sub { color: #888; }
 .why-points { display: flex; flex-direction: column; gap: 24px; margin-top: 8px; }
 .why-point { display: flex; gap: 20px; align-items: flex-start; }
-.why-icon { width: 44px; height: 44px; background: rgba(246,158,61,0.15); border: 1px solid rgba(246,158,61,0.3); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.why-icon { width: 44px; height: 44px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
 .why-point-text h3 { color: white; font-size: 16px; font-weight: 600; margin-bottom: 4px; }
-.why-point-text p { color: #888; font-size: 14px; line-height: 1.6; }
-.rating-card { background: rgba(246,158,61,0.08); border: 1px solid rgba(246,158,61,0.2); border-radius: 16px; padding: 44px 40px; text-align: center; }
+.why-icon .i { width: 20px; height: 20px; }
+.why-point-text p { color: #a3a3a3; font-size: 14px; line-height: 1.6; }
+.rating-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-md); padding: 44px 40px; text-align: center; }
 @media (max-width: 900px) {
   .why-inner { grid-template-columns: 1fr; gap: 40px; }
 }
@@ -110,23 +115,23 @@
 
 <!-- HEADER -->
 <header>
-  <a href="/"><img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO.png" alt="Stanley's Painting Services"></a>
+  <a href="/"><img src="img/logo.png" width="55" height="44" alt="Stanley's Painting Services"></a>
   <nav aria-label="Main">
     <a href="/" class="active" aria-current="page">Home</a>
     <a href="/services.html">Services</a>
-    <a href="/service-areas.html">Service Areas</a>
+    <a href="/service-areas.html">Service areas</a>
     <a href="/contact.html">Contact</a>
   </nav>
-  <a href="/get-a-quote.html" class="header-cta">Get Free Quote →</a>
+  <a href="/get-a-quote.html" class="header-cta">Get a free quote →</a>
   <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
     <span></span><span></span><span></span>
   </button>
   <div class="mobile-nav" id="mobile-nav">
     <a href="/" class="active" aria-current="page">Home</a>
     <a href="/services.html">Services</a>
-    <a href="/service-areas.html">Service Areas</a>
+    <a href="/service-areas.html">Service areas</a>
     <a href="/contact.html">Contact</a>
-    <a href="/get-a-quote.html" class="mobile-cta">Get Free Quote →</a>
+    <a href="/get-a-quote.html" class="mobile-cta">Get a free quote →</a>
   </div>
 </header>
 
@@ -137,7 +142,7 @@
 <section class="hero">
   <div class="hero-badge">
     <span class="dot"></span>
-    Gold Coast Local Painters
+    Gold Coast local painters
   </div>
   <h1>
     Gold Coast painters<br>
@@ -146,28 +151,28 @@
   <p class="hero-sub">
     <strong>Professional results, fair prices.</strong> Exterior, interior, roof and driveway painting by locals who take pride in every job.
   </p>
-  <a href="/get-a-quote.html" class="hero-btn">Get a Free Painting Quote →</a>
+  <a href="/get-a-quote.html" class="hero-btn">Get a free painting quote →</a>
   <p class="hero-small"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Quick &amp; easy · No obligation · 100% free</p>
 
   <div class="hero-stats">
     <div class="hero-stat">
-      <div class="hero-stat-num">100+</div>
-      <div class="hero-stat-label">Jobs Completed</div>
+      <div class="hero-stat-num num">100+</div>
+      <div class="hero-stat-label">Jobs completed</div>
     </div>
     <div class="hero-divider"></div>
     <div class="hero-stat">
-      <div class="hero-stat-num">5<svg class="i i-stat" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="sr-only"> stars</span></div>
-      <div class="hero-stat-label">Google Rating</div>
+      <div class="hero-stat-num num">5<svg class="i i-stat" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="sr-only"> stars</span></div>
+      <div class="hero-stat-label">Google rating</div>
     </div>
     <div class="hero-divider"></div>
     <div class="hero-stat">
-      <div class="hero-stat-num">100%</div>
-      <div class="hero-stat-label">Local &amp; In-House</div>
+      <div class="hero-stat-num num">100%</div>
+      <div class="hero-stat-label">Local &amp; in-house</div>
     </div>
     <div class="hero-divider"></div>
     <div class="hero-stat">
-      <div class="hero-stat-num">$0</div>
-      <div class="hero-stat-label">Obligation-Free Quotes</div>
+      <div class="hero-stat-num num">$0</div>
+      <div class="hero-stat-label">Obligation-free quotes</div>
     </div>
   </div>
 </section>
@@ -175,26 +180,26 @@
 
 <!-- TRUST BAR -->
 <div class="trust-bar">
-  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span> Gold Coast Locals</div>
-  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span> In-House Team Only</div>
-  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span> Affordable Pricing</div>
-  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></span> Obligation-Free Quotes</div>
-  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> 5-Star Rated</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span> Gold Coast locals</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span> In-house team only</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span> Affordable pricing</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></span> Obligation-free quotes</div>
+  <div class="trust-item"><span class="icon"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span> 5-star rated</div>
 </div>
 
 <!-- SERVICES -->
 <section class="services-section">
-  <div class="section-label">What We Do</div>
+  <div class="section-label">What we do</div>
   <h2 class="section-title">Our painting<br>services</h2>
   <p class="section-sub">From a fresh coat on your home exterior to a full roof repaint, we do it all.</p>
 
   <div class="services-grid">
     <a href="/services.html" class="service-card">
       <div class="service-img">
-        <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/Exterior%201.png" alt="Exterior Painting" loading="lazy" decoding="async">
+        <img src="img/exterior.webp" alt="Exterior Painting" loading="lazy" decoding="async">
       </div>
       <div class="service-body">
-        <div class="service-tag">Residential &amp; Commercial</div>
+        <div class="service-tag">Residential &amp; commercial</div>
         <h3>Interior & exterior painting</h3>
         <p>Transform your home's appeal with a professional exterior paint job that lasts. Full surface prep included.</p>
         <span class="service-link">Learn more →</span>
@@ -202,10 +207,10 @@
     </a>
     <a href="/services.html" class="service-card">
       <div class="service-img">
-        <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/GOLDCOAST-ROOF-PAINTING.png" alt="Roof Painting" loading="lazy" decoding="async">
+        <img src="img/roof.webp" alt="Roof Painting" loading="lazy" decoding="async">
       </div>
       <div class="service-body">
-        <div class="service-tag">Wash &amp; Paint Process</div>
+        <div class="service-tag">Wash &amp; paint process</div>
         <h3>Roof painting</h3>
         <p>Restore and protect your roof with a full wash, prime and premium paint process.</p>
         <span class="service-link">Learn more →</span>
@@ -213,10 +218,10 @@
     </a>
     <a href="/services.html" class="service-card">
       <div class="service-img">
-        <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/DRIVEWAY-PAINTING%201.png" alt="Driveway Painting" loading="lazy" decoding="async">
+        <img src="img/driveway.webp" alt="Driveway Painting" loading="lazy" decoding="async">
       </div>
       <div class="service-body">
-        <div class="service-tag">Slip-Resistant Coatings</div>
+        <div class="service-tag">Slip-resistant coatings</div>
         <h3>Driveway painting</h3>
         <p>Give your driveway a like-new finish with specialist coatings designed to withstand traffic and the elements.</p>
         <span class="service-link">Learn more →</span>
@@ -276,8 +281,8 @@
       <div class="rating-card">
         <div class="stars" style="font-size:48px;margin-bottom:12px;"><span class="stars-row" role="img" aria-label="5 out of 5 stars"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
         <div class="score" style="font-family:'Inter',system-ui,sans-serif;font-size:52px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
-        <div style="color:white;font-size:18px;font-weight:600;margin:8px 0 4px;">Google Reviews</div>
-        <div style="color:#a3a3a3;font-size:13px;letter-spacing:0.5px;text-transform:uppercase;">Verified Customer Ratings</div>
+        <div style="color:white;font-size:18px;font-weight:600;margin:8px 0 4px;">Google reviews</div>
+        <div style="color:#a3a3a3;font-size:14px;">Verified customer ratings</div>
         <div style="margin-top:20px;">
           <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" style="height:24px;opacity:0.6;filter:brightness(2);" loading="lazy" decoding="async">
         </div>
@@ -285,8 +290,8 @@
       <div class="rating-card">
         <div class="stars" style="font-size:48px;margin-bottom:12px;"><span class="stars-row" role="img" aria-label="5 out of 5 stars"><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="i" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></div>
         <div class="score" style="font-family:'Inter',system-ui,sans-serif;font-size:52px;font-weight:900;color:var(--orange);line-height:1;">5.0</div>
-        <div style="color:white;font-size:18px;font-weight:600;margin:8px 0 4px;">Local Search Reviews</div>
-        <div style="color:#a3a3a3;font-size:13px;letter-spacing:0.5px;text-transform:uppercase;">Verified Customer Ratings</div>
+        <div style="color:white;font-size:18px;font-weight:600;margin:8px 0 4px;">Local search reviews</div>
+        <div style="color:#a3a3a3;font-size:14px;">Verified customer ratings</div>
       </div>
     </div>
   </div>
@@ -296,7 +301,7 @@
 <section class="bottom-cta">
   <h2>Ready to transform<br>your property?</h2>
   <p>Join hundreds of Gold Coast homeowners who've trusted Stanley's.</p>
-  <a href="/get-a-quote.html" class="btn-dark">Get a Free Quote →</a>
+  <a href="/get-a-quote.html" class="btn-dark">Get a free quote →</a>
 </section>
 
 </main>
@@ -305,7 +310,7 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <img src="https://raw.githubusercontent.com/buckleydigital/stanleyspainting/main/LOGO-WHITE.png" alt="Stanley's Painting Services" loading="lazy" decoding="async">
+      <img src="img/logo-white.png" width="50" height="40" alt="Stanley's Painting Services" loading="lazy" decoding="async">
       <p>Professional painting services across the Gold Coast. Exterior, interior, roof and driveway painting by locals who take pride in every job.</p>
       <a href="tel:0406665708" class="footer-contact-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0406 665 708</a>
       <a href="mailto:contact@stanleyspainting.com.au" class="footer-contact-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> contact@stanleyspainting.com.au</a>
@@ -313,18 +318,18 @@
     </div>
     <div class="footer-col">
       <h2>Services</h2>
-      <a href="/services.html">Exterior Painting</a>
-      <a href="/services.html">Interior Painting</a>
-      <a href="/services.html">Roof Painting</a>
-      <a href="/services.html">Driveway Painting</a>
+      <a href="/services.html">Exterior painting</a>
+      <a href="/services.html">Interior painting</a>
+      <a href="/services.html">Roof painting</a>
+      <a href="/services.html">Driveway painting</a>
     </div>
     <div class="footer-col">
       <h2>Company</h2>
       <a href="/">Home</a>
       <a href="/services.html">Services</a>
-      <a href="/service-areas.html">Service Areas</a>
+      <a href="/service-areas.html">Service areas</a>
       <a href="/contact.html">Contact</a>
-      <a href="/get-a-quote.html">Get a Quote</a>
+      <a href="/get-a-quote.html">Get a quote</a>
     </div>
   </div>
   <div class="footer-bottom">
